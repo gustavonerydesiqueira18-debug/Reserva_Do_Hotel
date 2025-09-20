@@ -1,0 +1,14 @@
+/home/familia/Documentos/Hotel/bin/Debug/net8.0/Hotel
+/home/familia/Documentos/Hotel/bin/Debug/net8.0/Hotel.deps.json
+/home/familia/Documentos/Hotel/bin/Debug/net8.0/Hotel.runtimeconfig.json
+/home/familia/Documentos/Hotel/bin/Debug/net8.0/Hotel.dll
+/home/familia/Documentos/Hotel/bin/Debug/net8.0/Hotel.pdb
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.GeneratedMSBuildEditorConfig.editorconfig
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.AssemblyInfoInputs.cache
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.AssemblyInfo.cs
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.csproj.CoreCompileInputs.cache
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.dll
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/refint/Hotel.dll
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.pdb
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/Hotel.genruntimeconfig.cache
+/home/familia/Documentos/Hotel/obj/Debug/net8.0/ref/Hotel.dll
